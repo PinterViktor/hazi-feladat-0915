@@ -1,0 +1,7 @@
+C:\Users\User\source\repos\hazifeladat0915\hazifeladat0915\bin\Debug\hazifeladat0915.exe.config
+C:\Users\User\source\repos\hazifeladat0915\hazifeladat0915\bin\Debug\hazifeladat0915.exe
+C:\Users\User\source\repos\hazifeladat0915\hazifeladat0915\bin\Debug\hazifeladat0915.pdb
+C:\Users\User\source\repos\hazifeladat0915\hazifeladat0915\obj\Debug\hazifeladat0915.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\hazifeladat0915\hazifeladat0915\obj\Debug\hazifeladat0915.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\hazifeladat0915\hazifeladat0915\obj\Debug\hazifeladat0915.exe
+C:\Users\User\source\repos\hazifeladat0915\hazifeladat0915\obj\Debug\hazifeladat0915.pdb
